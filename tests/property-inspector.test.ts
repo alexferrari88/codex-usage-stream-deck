@@ -2,17 +2,17 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
 
-const pluginDirectory = new URL("../com.alexferrari88.codex-usage.sdPlugin/", import.meta.url);
+const pluginDirectory = new URL("../com.thealexferrari.codex-usage.sdPlugin/", import.meta.url);
 
 test("manifest wires the public action to mode and global Codex path settings", async () => {
   const manifest = JSON.parse(await readFile(new URL("manifest.json", pluginDirectory), "utf8"));
   const action = manifest.Actions.find(
-    (candidate: { UUID?: string }) => candidate.UUID === "com.alexferrari88.codex-usage.usage"
+    (candidate: { UUID?: string }) => candidate.UUID === "com.thealexferrari.codex-usage.usage"
   );
 
-  assert.equal(manifest.UUID, "com.alexferrari88.codex-usage");
+  assert.equal(manifest.UUID, "com.thealexferrari.codex-usage");
   assert.equal(manifest.Nodejs.Version, "20");
-  assert.equal(manifest.Version, "1.0.0.0");
+  assert.equal(manifest.Version, "1.0.1.0");
   assert.equal(action.PropertyInspectorPath, "ui/codex-remaining.html");
 
   const propertyInspector = await readFile(

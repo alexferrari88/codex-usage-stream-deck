@@ -1,6 +1,6 @@
 {
   "name": "codex-usage-stream-deck",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "scripts": {
@@ -9,8 +9,8 @@
     "typecheck": "tsc --noEmit",
     "render:fixtures": "tsx scripts/render-fixtures.ts",
     "assets": "tsx scripts/generate-assets.ts",
-    "validate": "streamdeck validate com.alexferrari88.codex-usage.sdPlugin",
-    "pack": "streamdeck pack com.alexferrari88.codex-usage.sdPlugin --force"
+    "validate": "streamdeck validate com.thealexferrari.codex-usage.sdPlugin",
+    "pack": "streamdeck pack com.thealexferrari.codex-usage.sdPlugin --force"
   },
   "dependencies": {
     "@elgato/streamdeck": "2.1.0"

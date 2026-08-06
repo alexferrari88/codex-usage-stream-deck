@@ -38,7 +38,7 @@ If the last command reports that you are not logged in, run `codex login` and co
 
 ## Install and set up
 
-1. Download [`com.alexferrari88.codex-usage.streamDeckPlugin`](https://github.com/alexferrari88/codex-usage-stream-deck/releases/latest/download/com.alexferrari88.codex-usage.streamDeckPlugin).
+1. Download [`com.thealexferrari.codex-usage.streamDeckPlugin`](https://github.com/alexferrari88/codex-usage-stream-deck/releases/latest/download/com.thealexferrari.codex-usage.streamDeckPlugin).
 2. Open the downloaded file and approve installation in Stream Deck.
 3. Drag **Codex Usage → Codex Usage** onto a key.
 4. Choose a display mode in the property inspector.
@@ -63,7 +63,7 @@ npm run validate
 npm run pack
 ```
 
-`npm run pack` writes `com.alexferrari88.codex-usage.streamDeckPlugin` in the repository root. Open that file to install the build. `npm run assets` regenerates the plugin icons, and `npm run render:fixtures` regenerates the screenshots.
+`npm run pack` writes `com.thealexferrari.codex-usage.streamDeckPlugin` in the repository root. Open that file to install the build. `npm run assets` regenerates the plugin icons, and `npm run render:fixtures` regenerates the screenshots.
 
 ## Troubleshooting
 

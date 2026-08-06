@@ -3,7 +3,7 @@ import nodeResolve from "@rollup/plugin-node-resolve";
 import terser from "@rollup/plugin-terser";
 import typescript from "@rollup/plugin-typescript";
 
-const sdPlugin = "com.alexferrari88.codex-usage.sdPlugin";
+const sdPlugin = "com.thealexferrari.codex-usage.sdPlugin";
 
 export default {
   input: "src/plugin.ts",

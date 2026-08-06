@@ -4,7 +4,7 @@ import sharp from "sharp";
 
 import { renderUsageSvg } from "../src/usage.js";
 
-const root = path.resolve("com.alexferrari88.codex-usage.sdPlugin", "imgs");
+const root = path.resolve("com.thealexferrari.codex-usage.sdPlugin", "imgs");
 await mkdir(path.join(root, "plugin"), { recursive: true });
 await mkdir(path.join(root, "actions", "usage"), { recursive: true });
 

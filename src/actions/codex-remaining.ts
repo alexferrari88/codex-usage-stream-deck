@@ -27,7 +27,7 @@ type UsageSettings = {
   displayMode?: DisplayMode;
 };
 
-@action({ UUID: "com.alexferrari88.codex-usage.usage" })
+@action({ UUID: "com.thealexferrari.codex-usage.usage" })
 export class CodexRemainingAction extends SingletonAction<UsageSettings> {
   private timer: NodeJS.Timeout | undefined;
   private readonly displayModes = new WeakMap<KeyAction<UsageSettings>, DisplayMode>();

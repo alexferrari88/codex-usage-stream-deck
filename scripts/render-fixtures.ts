@@ -24,7 +24,7 @@ for (const fixture of fixtureCases) {
   await writeFile(path.join(outputDirectory, `${fixture.name}.svg`), svg);
   const png = await sharp(Buffer.from(svg)).resize(72, 72).png().toBuffer();
   await writeFile(path.join(outputDirectory, `${fixture.name}.png`), png);
-  cards.push(await sharp(png).resize(720, 720, { kernel: "nearest" }).png().toBuffer());
+  cards.push(await sharp(Buffer.from(svg)).resize(720, 720).png().toBuffer());
 }
 
 const gap = 24;
@@ -63,7 +63,7 @@ for (const resetCase of resetCases) {
   await writeFile(path.join(outputDirectory, `${resetCase.name}.svg`), resetCase.svg);
   const png = await sharp(Buffer.from(resetCase.svg)).resize(72, 72).png().toBuffer();
   await writeFile(path.join(outputDirectory, `${resetCase.name}.png`), png);
-  resetCards.push(await sharp(png).resize(720, 720, { kernel: "nearest" }).png().toBuffer());
+  resetCards.push(await sharp(Buffer.from(resetCase.svg)).resize(720, 720).png().toBuffer());
 }
 const resetContactWidth = resetCards.length * 720 + (resetCards.length - 1) * gap;
 await sharp({ create: { width: resetContactWidth, height: 720, channels: 4, background: "#111827" } })
@@ -71,4 +71,4 @@ await sharp({ create: { width: resetContactWidth, height: 720, channels: 4, back
   .png()
   .toFile(path.join(outputDirectory, "reset-contact-sheet.png"));
 
-console.log(`Rendered ${fixtureCases.length} usage fixtures and ${resetCases.length} reset fixtures at exactly 72x72 in ${outputDirectory}`);
+console.log(`Rendered ${fixtureCases.length} usage fixtures and ${resetCases.length} reset fixtures at 72x72, with vector-rendered 720x720 contact-sheet cards, in ${outputDirectory}`);

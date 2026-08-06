@@ -3,7 +3,7 @@
   "Actions": [
     {
       "Name": "Codex Usage",
-      "UUID": "com.alexferrari88.codex-usage.usage",
+      "UUID": "com.thealexferrari.codex-usage.usage",
       "Icon": "imgs/actions/usage/action",
       "PropertyInspectorPath": "ui/codex-remaining.html",
       "Tooltip": "Shows Codex usage left or the next quota reset.",
@@ -43,6 +43,6 @@
   "Software": {
     "MinimumVersion": "7.1"
   },
-  "UUID": "com.alexferrari88.codex-usage",
-  "Version": "1.0.0.0"
+  "UUID": "com.thealexferrari.codex-usage",
+  "Version": "1.0.1.0"
 }
