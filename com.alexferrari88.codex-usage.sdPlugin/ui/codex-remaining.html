@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Codex Usage Settings</title>
+  <meta charset="utf-8">
+  <script src="sdpi-components.js"></script>
+</head>
+<body>
+  <sdpi-item label="Display mode">
+    <sdpi-select setting="displayMode" default="usage">
+      <option value="usage">Usage left</option>
+      <option value="reset-exact">Reset: exact date and time</option>
+      <option value="reset-countdown">Reset: time remaining</option>
+    </sdpi-select>
+  </sdpi-item>
+  <sdpi-item label="Codex executable">
+    <sdpi-textfield setting="codexExecutablePath" global placeholder="Optional absolute path"></sdpi-textfield>
+  </sdpi-item>
+  <sdpi-item>
+    <sdpi-paragraph>Leave blank when the codex command is available to Stream Deck.</sdpi-paragraph>
+  </sdpi-item>
+</body>
+</html>

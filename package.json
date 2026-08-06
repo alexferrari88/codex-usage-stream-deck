@@ -1,0 +1,32 @@
+{
+  "name": "codex-usage-stream-deck",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rollup -c",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "render:fixtures": "tsx scripts/render-fixtures.ts",
+    "assets": "tsx scripts/generate-assets.ts",
+    "validate": "streamdeck validate com.alexferrari88.codex-usage.sdPlugin",
+    "pack": "streamdeck pack com.alexferrari88.codex-usage.sdPlugin --force"
+  },
+  "dependencies": {
+    "@elgato/streamdeck": "2.1.0"
+  },
+  "devDependencies": {
+    "@elgato/cli": "1.7.4",
+    "@rollup/plugin-commonjs": "28.0.6",
+    "@rollup/plugin-node-resolve": "16.0.3",
+    "@rollup/plugin-terser": "^1.0.0",
+    "@rollup/plugin-typescript": "12.1.4",
+    "@tsconfig/node24": "24.0.1",
+    "@types/node": "24.10.1",
+    "rollup": "4.62.4",
+    "sharp": "^0.35.3",
+    "tslib": "2.8.1",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3"
+  }
+}

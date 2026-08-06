@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="72" height="72" role="img" aria-label="Codex remaining 75 percent, stale data">
+  <rect width="72" height="72" rx="7" fill="#09111d"/>
+  <text x="36" y="13" fill="#d7e0ea" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" letter-spacing="0.6" text-anchor="middle">CODEX LEFT</text>
+  <text x="36" y="46" fill="#eaf2fb" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">75%</text>
+<g aria-label="stale data"><circle cx="18" cy="52" r="1.5" fill="#a8b3c2"/><text x="22" y="54" fill="#a8b3c2" font-family="Arial, Helvetica, sans-serif" font-size="5" font-weight="700" letter-spacing="0.4">STALE</text></g>
+  <rect x="8" y="59" width="56" height="6" rx="3" fill="#263548"/>
+  <rect id="remaining-fill" x="8" y="59" width="42" height="6" rx="3" fill="#94e633"/>
+</svg>

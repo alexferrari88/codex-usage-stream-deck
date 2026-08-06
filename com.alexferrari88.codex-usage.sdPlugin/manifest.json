@@ -1,0 +1,48 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "Actions": [
+    {
+      "Name": "Codex Usage",
+      "UUID": "com.alexferrari88.codex-usage.usage",
+      "Icon": "imgs/actions/usage/action",
+      "PropertyInspectorPath": "ui/codex-remaining.html",
+      "Tooltip": "Shows Codex usage left or the next quota reset.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "Image": "imgs/actions/usage/key",
+          "ShowTitle": false
+        }
+      ]
+    }
+  ],
+  "Author": "alexferrari88",
+  "Category": "Codex Usage",
+  "CategoryIcon": "imgs/plugin/category",
+  "CodePath": "bin/plugin.js",
+  "Description": "Displays Codex usage left or the next quota reset using the local Codex CLI.",
+  "Icon": "imgs/plugin/plugin",
+  "Name": "Codex Usage",
+  "Nodejs": {
+    "Version": "20"
+  },
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "13"
+    },
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "SDKVersion": 3,
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "UUID": "com.alexferrari88.codex-usage",
+  "Version": "1.0.0.0"
+}
